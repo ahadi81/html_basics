@@ -1,0 +1,24 @@
+ol{
+    color: darkslategrey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+h2{
+    color: deeppink;
+}
+table{
+    width: 80%;
+    border-collapse: collapse;
+
+}
+th ,td{ 
+    border: 2px solid rgb(70, 67, 67);
+    padding: 15px;
+    
+}
+td{ background-color: cadetblue;
+text-align: center;}
+th{ background-color: rgba(204, 154, 154, 0.493);
+color: white;}
+
+

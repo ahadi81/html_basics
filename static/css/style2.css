@@ -1,0 +1,37 @@
+.fruits{
+    color: rgb(248, 245, 245);
+    background-color: rgb(124, 69, 18);
+    padding: 15px;
+    border: 1px solid black;
+    text-align: justify;
+    
+
+}
+.football{
+    background-color: darkred;
+    color: antiquewhite;
+    margin: 10px;
+    padding: 20px;
+    text-align:justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    
+
+}
+#computers{
+    background-color: rgb(66, 66, 66);
+    color: white;
+    border: 1px solid silver;
+    border-radius: 9px;
+}
+img{
+    margin: auto;
+    padding-left: 30px;
+    
+}
+
+
+body{
+    background-color: rgb(207, 205, 205);
+    
+}
